@@ -1,0 +1,282 @@
+
+.project-page {
+    min-height: 100vh;
+    padding: 100px 20px 50px;
+    background: #e8edb8;
+}
+
+.project-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.project-category {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.project-container > h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.project-image-container {
+    width: fit-content;
+    max-width: 100%;
+
+    background: #d8dfaa;
+
+    border: 2px solid #151b12;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    margin: 0 auto 30px;
+    padding: 0;
+}
+
+.project-image-container img {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 450px;
+
+    object-fit: contain;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+}
+
+.project-image-container img[hidden] {
+    display: none;
+}
+
+.project-image-container p {
+    font-size: 20px;
+
+    margin: 0;
+    padding: 40px;
+
+    text-align: center;
+}
+
+.project-image-container p[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   EXTERNAL PROJECT BUTTON
+========================================= */
+
+.project-link-container {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin: -5px auto 30px;
+}
+
+.project-link-container[hidden] {
+    display: none;
+}
+
+.project-link-button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 24px;
+
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+
+    color: #151b12;
+    background-color: #a8c47a;
+
+    border: 2px solid #151b12;
+
+    box-shadow: 4px 4px 0 #151b12;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.project-link-button:hover {
+    background-color: #bdd895;
+
+    transform: translate(-2px, -2px);
+
+    box-shadow: 6px 6px 0 #151b12;
+}
+
+.project-link-button:active {
+    transform: translate(4px, 4px);
+
+    box-shadow: 0 0 0 #151b12;
+}
+
+#project-link-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+#project-link-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+
+/* =========================================
+   PROJECT DESCRIPTION SECTIONS
+========================================= */
+
+.project-description-section {
+    width: 88%;
+
+    margin: 0 auto 25px;
+    padding: 0;
+
+    background-color: #f3f0dc;
+
+    border: 2px solid #151b12;
+
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+
+    overflow: hidden;
+}
+
+.project-description-section h2 {
+    font-size: 28px;
+    font-weight: bold;
+
+    text-align: center;
+
+    color: #151b12;
+    background-color: #dce8ad;
+
+    margin: 0;
+    padding: 10px 15px;
+
+    border-bottom: 2px solid #151b12;
+}
+
+.project-description-section p {
+    font-size: 19px;
+    line-height: 1.35;
+
+    color: #151b12;
+
+    padding: 18px 24px;
+    margin: 0;
+
+    white-space: pre-line;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-button-container {
+    text-align: center;
+
+    margin-top: 35px;
+}
+
+.back-button {
+    display: inline-block;
+
+    background: #20a82f;
+    color: #071007;
+
+    text-decoration: none;
+
+    border: 2px solid #111b10;
+
+    padding: 10px 20px;
+
+    box-shadow: 3px 3px 0 #111b10;
+
+    font-size: 20px;
+
+    transition: 0.15s;
+}
+
+.back-button:hover {
+    background: #35c443;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .project-page {
+        padding-top: 135px;
+    }
+
+    .project-container > h1 {
+        font-size: 32px;
+    }
+
+    .project-image-container {
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .project-image-container img {
+        max-width: 100%;
+        max-height: 350px;
+    }
+
+    .project-description-section {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .project-description-section h2 {
+        font-size: 26px;
+        padding: 8px 12px;
+    }
+
+    .project-description-section p {
+        font-size: 19px;
+        padding: 15px 18px;
+    }
+
+    .project-link-button {
+        font-size: 22px;
+        padding: 9px 18px;
+    }
+
+}
